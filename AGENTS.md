@@ -15,10 +15,10 @@ bun run preview        # Serve dist/ under the base path
 bun run test           # Run all tests (bun test)
 bun run test:watch     # Watch mode
 bun run test:coverage  # Coverage report
-bun run lint           # Biome lint
-bun run format         # Biome format
+bun lint               # Lint (add --fix to fix problems)
+bun fmt                # Format (add --check to only check)
 bun run typecheck      # Type checking with bun check (strict, checks JS via JSDoc)
-bun run check-all      # Lint + typecheck + test (run before committing)
+bun run check-all      # Lint + format check + typecheck + test (run before committing)
 bun test src/js/utils.test.js # Run a single test file
 ```
 

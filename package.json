@@ -4,29 +4,25 @@
   "description": "",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.3",
+  "packageManager": "bun@1.5.0",
   "homepage": "https://rkeelan.github.io/MmeKeelan.com",
   "scripts": {
     "test": "bun test",
     "test:watch": "bun test --watch",
     "test:coverage": "bun test --coverage",
     "dev": "bun scripts/dev.ts",
-    "build": "bun build ./src/*.html --root ./src --splitting --minify --public-path /MmeKeelan.com/ --outdir dist",
+    "build": "bun build ./src/*.html --root ./src --splitting --minify --css-target=chrome87,edge88,firefox78,safari14 --public-path /MmeKeelan.com/ --outdir dist",
     "preview": "bun scripts/preview.ts",
     "upgrade-deps": "ncu -u && bun install",
-    "lint": "biome lint .",
-    "format": "biome format --write .",
-    "format:check": "biome format .",
     "typecheck": "bun check",
-    "check-all": "bun run lint && bun run typecheck && bun run test"
+    "check-all": "bun lint && bun fmt --check && bun run typecheck && bun run test"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@biomejs/biome": "2.5.14",
     "@happy-dom/global-registrator": "21.0.4",
-    "@types/bun": "1.4.3",
+    "@types/bun": "1.5.0",
     "@types/node": "26.6.2",
     "npm-check-updates": "23.1.0",
     "typescript": "6.0.3"

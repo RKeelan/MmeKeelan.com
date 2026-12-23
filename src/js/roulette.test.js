@@ -39,6 +39,7 @@ const mockStopButton = { addEventListener: vi.fn() };
 // Mock Image constructor
 class MockImage {
   constructor() {
+    /** @type {(() => void) | null} */
     this.onload = null;
     this.src = '';
     this.width = 20;
