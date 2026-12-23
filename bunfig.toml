@@ -3,3 +3,33 @@ exact = true
 
 [test]
 preload = ["./happydom.ts"]
+
+[lint]
+maxWarnings = 0
+
+[lint.rules]
+array-callback-return = ["error", { checkForEach = true }]
+no-cond-assign = ["error", "always"]
+no-constructor-return = "error"
+no-eval = "error"
+no-inner-declarations = ["error", "both"]
+no-label-var = "error"
+no-return-assign = ["error", "always"]
+no-self-compare = "error"
+no-use-before-define = [
+  "error",
+  { functions = false, classes = false, variables = false },
+]
+"oxc/bad-min-max-func" = "error"
+"oxc/misrefactored-assign-op" = "error"
+"unicorn/new-for-builtins" = "error"
+"unicorn/no-thenable" = "error"
+
+[fmt]
+singleQuote = true
+ignorePatterns = ["*.html", "*.md", "*.toml", "*.yml"]
+
+# Quotes in CSS are double.
+[[fmt.overrides]]
+files = ["*.css"]
+options = { singleQuote = false }

@@ -23,16 +23,16 @@ A collection of games and learning aids for primary French Immersion teachers, w
 
 ## Development
 
-Bun 1.4.3 or later is required.
+Bun 1.5.0 or later is required.
 
 ```bash
 bun install
 bun run dev         # serve every page at http://localhost:3000, with hot reload
 bun run test
-bun run lint
-bun run format
+bun lint
+bun fmt
 bun run typecheck
-bun run check-all   # lint, check types and run the tests
+bun run check-all   # lint, check formatting and types, and run the tests
 bun run build       # write the site to dist/
 bun run preview     # serve dist/ at http://localhost:3000/MmeKeelan.com/, the path GitHub Pages uses
 ```
