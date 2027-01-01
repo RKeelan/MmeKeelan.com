@@ -18,7 +18,7 @@ bun run test:coverage  # Coverage report
 bun lint               # Lint (add --fix to fix problems)
 bun fmt                # Format (add --check to only check)
 bun run typecheck      # Type checking with bun check (strict, checks JS via JSDoc)
-bun run check-all      # Lint + format check + typecheck + test (run before committing)
+bun run check-all      # Lint + format check + typecheck + all tests
 bun test src/js/utils.test.js # Run a single test file
 ```
 
@@ -53,7 +53,7 @@ Always pin dependencies to exact versions — no `^`, `~`, or bare package names
 
 ## Git Conventions
 
-- Run `bun run check-all` before committing.
+- Before committing, run `bun lint`, `bun fmt --check`, `bun run typecheck`, and the tests that cover the change.
 - Ideal commit is small enough for a single subject line (no body needed). When a body is needed, use `-` bullet points.
 - Never manually add PR numbers like `(#9)` to commit subjects — GitHub adds these automatically on squash merge.
 - Merge PRs with: `gh pr merge --squash --delete-branch && git fetch --prune`
